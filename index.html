@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Series De Anime</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Top Animes - Jikan API</h1>
+        <p>Seleccione un anime para ver sus detalles</p>
+    </header>
+
+    <main>
+        
+        <section class="selector">
+            <label for="animeSelect">Seleccionar Anime:</label>
+            <select id="animeSelect">
+                <option value="">Cargando...</option>
+            </select>
+        </section>
+
+        
+        <section class="tabla">
+            <table id="animeTable">
+                <thead>
+                    <tr>
+                        <th>Título en Inglés</th>
+                        <th>Título en Japonés</th>
+                        <th>Imagen</th>
+                        <th>Episodios</th>
+                        <th>Duración</th>
+                    </tr>
+                </thead>
+                <tbody id="animeTableBody">
+                    <tr><td colspan="5" class="loading">Seleccione un anime para ver la información</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+   <script src="./js/app.js"></script>
+</body>
+</html>
